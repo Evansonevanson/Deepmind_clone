@@ -3,8 +3,13 @@
     padding: 0;
     box-sizing: border-box;
     /* background: rgb(0 100 0 / 0.1) !important; */
-
 }
+
+ html, body {
+        width: 100%;
+        overflow-x: hidden;
+        background-color: var(--background-color);
+    }
 @font-face {
     font-family: 'Google Sans';
     src: url(../fonts/GoogleSansDisplay-Bold.ttf) format('truetype');
@@ -1001,10 +1006,7 @@ h2{
 
 @media screen and (max-width: 550px) {
 
-    html, body {
-        width: 100%;
-        overflow-x: hidden;
-    }
+   
 
     .container{
         padding: 1rem;
