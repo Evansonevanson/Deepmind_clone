@@ -6,10 +6,9 @@
 }
 
  html, body {
-        width: 100%;
-        overflow-x: hidden;
         background-color: var(--background-color);
-    }
+}
+
 @font-face {
     font-family: 'Google Sans';
     src: url(../fonts/GoogleSansDisplay-Bold.ttf) format('truetype');
@@ -316,12 +315,13 @@ button.icon_btn:hover{
     width: 100%;
     min-width: 28rem;
     height: auto;
+    position: sticky;
+    top: 3rem;
+    align-self: start;
 }
 .left_main_wrapper{
     width: 100%;
     height: auto;
-    position: sticky;
-    top: 3rem;
     display: flex;
     flex-direction: column;
     justify-content: start;
@@ -1006,7 +1006,11 @@ h2{
 
 @media screen and (max-width: 550px) {
 
-   
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+        background-color: var(--background-color);
+    }
 
     .container{
         padding: 1rem;
